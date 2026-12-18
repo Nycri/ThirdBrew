@@ -1,0 +1,5 @@
+/app/config/local.php
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/.phase1-test/
+
